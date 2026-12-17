@@ -68,7 +68,7 @@
 | **Action** | string | 操作指令名称 |**Yes**|
 | **Message** | string | 返回错误消息，当 `RetCode` 非 0 时提供详细的描述信息 |No|
 | **ResourceEnough** | boolean | 资源是否充足 |No|
-| **RdmaClusterIds** | array[string] | 随机的资源对应的RdmaClusterId数组，若资源不足则为空，只有快杰系列机型，以及A800才可能有此字段 |No|
+| **RdmaClusterIds** | array[string] | 随机的资源对应的RdmaClusterId数组，若资源不足则为空，只有快杰系列机型，以及A系列才可能有此字段 |No|
 
 
 
